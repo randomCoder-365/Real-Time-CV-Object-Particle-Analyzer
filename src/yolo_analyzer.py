@@ -110,7 +110,7 @@ def analyze_particles(
 if __name__ == "__main__":
 
     output_image, measurements = analyze_particles(
-        "data/overlapping_particles.jpg"
+        "data/test_objects.jpg"
     )
 
     print("Total measured objects:", len(measurements))
