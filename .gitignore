@@ -12,3 +12,15 @@ outputs/
 
 # Environment variables
 .env
+
+# Training datasets
+datasets/
+
+# Model training outputs
+runs/
+
+# Generated model weights
+*.pt
+
+# Dataset inspection outputs
+outputs/dataset_preview/
