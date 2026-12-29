@@ -24,3 +24,5 @@ runs/
 
 # Dataset inspection outputs
 outputs/dataset_preview/
+
+*.cache
